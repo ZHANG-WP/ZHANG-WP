@@ -235,20 +235,16 @@ class WeiPengChang:
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZHANG-WP&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=ZHANG-WP&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="97%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZHANG-WP&theme=tokyo-night&hide_border=true&area=true" width="97%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ZHANG-WP&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" />
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ZHANG-WP/ZHANG-WP/output/github-snake-dark.svg" width="97%" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3d59a1,45:24283b,100:0d1117&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:24283b,100:3d59a1&height=8" />
